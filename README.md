@@ -11,7 +11,7 @@ The palletizer automates the creation of multi-layer pallets — stacking boxes 
 - Fault detection, alarm management, and multi-level stop handling (Emergency / Immediate / On-Phase)
 - Simulation bridge for sensor inputs and actuator outputs
 
-## Demo
+## Complete Simulation
 
 <!-- Add your GIF here -->
 ![Simulation Demo](assets/demo.gif)
